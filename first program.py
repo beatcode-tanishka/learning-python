@@ -38,8 +38,8 @@ age = 17
 old = False
 a = None
 print(type(age))
-print(type(old))
-print(type(a))
+print(type(old)) #boolean
+print(type(a)) #NoneType
 
 e = 945
 h = 276
@@ -70,13 +70,13 @@ print(a - b)
 print(a * b)
 print(a / b)
 print(a % b)
-print(a ** b)
+print(a ** b) #power
 
 #relational operators
 k = 455
 f = 877
 print( k == f)
-print( k != f)
+print( k != f) #not equal to
 print( k >= f)
 print( k <= f)
 print( k > f)
@@ -84,14 +84,14 @@ print( k < f)
 
 #assignment operators
 num =45
-num *= 2
+num *= 2 #num = num * 2
 print(num)
 
 #logical operators
 x = 66
 y = 55
-print(not(x < y))
-print(not True)
+print(not(x < y)) #not
+print(not True) 
 
 val1 = True
 val2 = True
